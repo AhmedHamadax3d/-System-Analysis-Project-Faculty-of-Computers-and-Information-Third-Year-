@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7C2E9E0-8B96-4394-B687-4BAF9F41BA9D}|Resturantmangement\\Resturantmangement.csproj|c:\\users\\33665\\source\\repos\\resturantmangement\\resturantmangement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7C2E9E0-8B96-4394-B687-4BAF9F41BA9D}|Resturantmangement\\Resturantmangement.csproj|solutionrelative:resturantmangement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7C2E9E0-8B96-4394-B687-4BAF9F41BA9D}|Resturantmangement\\Resturantmangement.csproj|c:\\users\\33665\\source\\repos\\resturantmangement\\resturantmangement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7C2E9E0-8B96-4394-B687-4BAF9F41BA9D}|Resturantmangement\\Resturantmangement.csproj|solutionrelative:resturantmangement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7C2E9E0-8B96-4394-B687-4BAF9F41BA9D}|Resturantmangement\\Resturantmangement.csproj|c:\\users\\33665\\source\\repos\\resturantmangement\\resturantmangement\\resturantmangement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A7C2E9E0-8B96-4394-B687-4BAF9F41BA9D}|Resturantmangement\\Resturantmangement.csproj|solutionrelative:resturantmangement\\resturantmangement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7C2E9E0-8B96-4394-B687-4BAF9F41BA9D}|Resturantmangement\\Resturantmangement.csproj|c:\\users\\33665\\source\\repos\\resturantmangement\\resturantmangement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7C2E9E0-8B96-4394-B687-4BAF9F41BA9D}|Resturantmangement\\Resturantmangement.csproj|solutionrelative:resturantmangement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Resturantmangement",
+              "DocumentMoniker": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\Resturantmangement\\Resturantmangement.csproj",
+              "RelativeDocumentMoniker": "Resturantmangement\\Resturantmangement.csproj",
+              "ToolTip": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\Resturantmangement\\Resturantmangement.csproj",
+              "RelativeToolTip": "Resturantmangement\\Resturantmangement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-27T19:33:25.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\Resturantmangement\\Program.cs",
+              "RelativeDocumentMoniker": "Resturantmangement\\Program.cs",
+              "ToolTip": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\Resturantmangement\\Program.cs",
+              "RelativeToolTip": "Resturantmangement\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T19:18:07.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\Resturantmangement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Resturantmangement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\Resturantmangement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Resturantmangement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-27T18:01:37.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\Resturantmangement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Resturantmangement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\33665\\source\\repos\\Resturantmangement\\Resturantmangement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Resturantmangement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-27T17:51:53.589Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
